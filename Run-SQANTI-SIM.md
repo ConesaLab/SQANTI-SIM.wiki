@@ -25,11 +25,11 @@ Once the environment is loaded, add *cDNA Cupcake* to the path:
 
 #### 3. Run SQANTI-SIM
 
-To run SQANTI-SIM, just call the python script `sqanti-sim.py` and choose one of the four running modes (*classif*, *design*, *sim* or *eval*) and specify the required and desired inputs. 
+To run SQANTI-SIM, just call the python script `sqanti-sim.py` and choose one of the four running modes (*classif*, *design*, *sim*, *full-sim* or *eval*) and specify the required and desired inputs. 
 
 ```
 (SQANTI-SIM.env)$ usage: python sqanti-sim.py <mode> --help
-(SQANTI-SIM.env)$ modes: classif, design, sim, eval
+(SQANTI-SIM.env)$ modes: classif, design, sim, full-sim, eval
 ```
 
 Refer to [*Parameters summary*](https://github.com/ConesaLab/SQANTI-SIM/wiki/Parameters-summary) for a brief explanation of the parameters for running SQANTI-SIM or use `python sqanti-sim.py <mode> --help`. For a detailed description of the different modes and how to use them refer to:
