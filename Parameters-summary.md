@@ -16,7 +16,7 @@
 
 ## <a name="design"></a>design
 
-In this mode, you have three sub-modes that share some common arguments but have their unique arguments.
+In this mode, there are three sub-modes, each with both common and unique arguments.
 
 **Common arguments**
 
@@ -26,7 +26,7 @@ In this mode, you have three sub-modes that share some common arguments but have
 | --gtf | T | str | Complete reference annotation in GTF format | |
 | -o/--output | F | str | Prefix for output files | Same as -i |
 | -d/--dir | F | str | Directory for output files | . |
-| -nt/--trans_number | F | int | Total number of transcripts to simulate | 10000 |
+| -nt/--trans_number | F | int | Total number of transcripts to simulate | 30000 or same as train data |
 | --ISM | F | int | Number of incomplete-splice-matches to simulate | 0 |
 | --NIC | F | int | Number of novel-in-catalog to simulate | 0 |
 | --NNC | F | int | Number of novel-not-in-catalog to simulate | 0 |
@@ -58,11 +58,11 @@ In this mode, you have three sub-modes that share some common arguments but have
 | Parameter | Required | Type | Description | Default
 | --- | :---: | :---: | --- | :---: |
 | --genome | T | str | Reference genome FASTA | |
-| --pb_reads/--ont_reads/--mapped_reads | T | str | PacBio or ONT reads for quantification in FASTA, FASTQ or aligned SAM format| |
+| --expr_file/--long_reads | F | str | PacBio or ONT reads for quantification in FASTA, FASTQ or aligned SAM format | pre-trained data |
+| --pb/--ont | F | | To use PacBio or ONT simulation settings | |
 | --iso_complex | F | | If used the program will approximate the expressed isoform complexity (number of isoforms per gene) | |
-| --diff_exp | F | | If used the program will assign different expression values for novel and known transcripts | |
-| --low_prob | F | float | Low value of prob vector (used if --diff_exp) | 0.1 |
-| --high_prob | F | float | High value of prob vector (used if --diff_exp) | 0.9 |
+| --diff_exp | F | | Factor for adjusting the odds of novel and known transcripts expression assignments. A value of 0 means no bias between the two types. A higher value increases the bias towards novel transcripts having lower expression | 2|
+| --read_type| F | str | Read type for ONT expression level (if --ont). Choose between "cDNA" or "dRNA" | cDNA |
 
 ## <a name="sim"></a>sim
 
@@ -72,10 +72,17 @@ In this mode, you have three sub-modes that share some common arguments but have
 | --gtf | T | str | Complete reference annotation in GTF format | |
 | --genome | T | str | Reference genome FASTA | |
 | --pb/--ont | T | | Choose to simulate ONT or PacBio reads | |
+| --pbsim/--isoseqsim | F | | If using --pb choose between PBSIM3 and IsoSeqSim simulator | pbsim |
 | --read_type| F | str | Read type for NanoSim simulation. Choose between "cDNA" or "dRNA" | cDNA |
 | --illumina | F | | If used the program will simulate Illumina reads with Polyester | |
+| --CAGE | F | | If used the program will simulate a sample-specific CAGE peak BED file and automatically simulate short-reads as well | |
 | --long_count | F | int | Number of long reads to simulate (if not given it will use the requested_counts from the --trans_index file) | |
 | --short_count | F | int | Number of short reads to simulate (if not given it will use the requested_counts from the --trans_index file) | |
+| --nanosim_model | F | str | Directory of the pre-trained NanoSim model | |
+| --pbsim_model | F | str | PBSIM3 quality score pre-trained model | |
+| --isoseqsim_model | F | str | One-line tab-separated file with substitution, deletion and insertion error | |
+| --CAGE_model | F | str | Directory of the pre-trained CAGE model | |
+| --falseCAGE_prop | F | float | Proportion (0, 1) of simulated CAGE peaks that are not derived from actual TSS locations | 0.2 |
 | -d/--dir | F | str | Directory for output files | . |
 | -k/--cores | F | int | Number of cores to run in parallel | 1 |
 | -s/--seed | F | int | Randomizer seed | None |
