@@ -10,42 +10,44 @@ Following dependencies are required for running *SQANTI-SIM*:
 #### Python packages
 
 ![python](https://img.shields.io/badge/python-3.7-blue)
-* bx-python (Tested with version 0.8.13)
-* BioPython (Tested with version 1.79)
-* numpy (Tested with version 1.21.5)
-* pandas (Tested with version 1.3.5)
-* scipy (Tested with version 1.7.3)
-* tqdm (Tested with version 4.63.0)
+* bx-python (Tested with version 0.9.0)
+* BioPython (Tested with version 1.81)
+* numpy (Tested with version 1.24.3)
+* pandas (Tested with version 2.0.1)
+* scipy (Tested with version 1.10.1)
+* tqdm (Tested with version 4.65.0)
 
 #### R packages
 
 ![R](https://img.shields.io/badge/R-4.1.2-blue)
-* [polyester](https://github.com/alyssafrazee/polyester) (Tested with version 1.30.0)
-* dplyr (Tested with version 1.0.9)
-* ggplot2 (Tested with version 3.3.6)
-* tidyr (Tested with version 1.2.0)
-* DT (Tested with version 0.21)
-* fmsb (Tested with version 0.7.3)
+* [polyester](https://github.com/alyssafrazee/polyester) (Tested with version 1.34.0)
+* dplyr (Tested with version 1.1.2)
+* ggplot2 (Tested with version 3.4.2)
+* ggpubr (Tested with version 0.6.0)
+* tidyr (Tested with version 1.3.0)
+* DT (Tested with version 0.28)
+* fmsb (Tested with version 0.7.5)
 * griExtra (Tested with version 2.3)
-* knitr (Tested with version 1.37)
-* rmarkdown (Tested with version 2.13)
+* knitr (Tested with version 1.43)
+* rmarkdown (Tested with version 2.21)
 
 #### External programs and scripts
 
-* [Minimap2](https://github.com/lh3/minimap2) (Tested with version 2.24)
-* [STAR](https://github.com/alexdobin/STAR) (Tested with version 2.7.10a)
-* [cDNA_Cupcake](https://github.com/Magdoll/cDNA_Cupcake) (Tested with version 28.0.0)
-* [IsoSeqSim](https://github.com/yunhaowang/IsoSeqSim) (Tested with version 0.1)
+* [Minimap2](https://github.com/lh3/minimap2) (Tested with version 2.26)
+* [STAR](https://github.com/alexdobin/STAR) (Tested with version 2.7.10b)
+* [cDNA_Cupcake](https://github.com/Magdoll/cDNA_Cupcake) (Tested with version 29.0.0)
+* [IsoSeqSim](https://github.com/yunhaowang/IsoSeqSim) (Tested with version 0.2)
 * [NanoSim requirements](https://github.com/bcgsc/NanoSim) (Tested with version 3.1.0)
-* [SQANTI3 requirements](https://github.com/ConesaLab/SQANTI3) (Tested with version 5.0)
+* [PBSIM3] (https://github.com/yukiteruono/pbsim3) (Tested wuth version 3.0.0)
+* [SQANTI3 requirements](https://github.com/ConesaLab/SQANTI3) (Tested with version 5.1.2)
 
-SQANTI-SIM has been tested on python 3.7 and R 4.1.2. You can check your python and R versions by:
+SQANTI-SIM has been tested on python 3.10.11 and R 4.2.3. You can check your python and R versions by:
 
 ```
 python --version
-# Python 3.7.12
+# Python 3.10.11
 R --version
-# R version 4.1.2
+# R version 4.2.3
 ```
 
 ## <a name="installation"></a>Install SQANTI-SIM
@@ -54,7 +56,7 @@ The recommended way to install all SQANTI-SIM dependencies is via Anaconda. [Her
 
 #### 1. Install and update Anaconda
 
-Make sure you have Anaconda installed and updated. In case Anaconda is not installed, please refer to its [documentation](https://docs.anaconda.com/anaconda/install/).
+To install SQANTI-SIM and its dependencies, we recommend using Anaconda. If you don't have Anaconda installed, please refer to its [documentation](https://docs.anaconda.com/anaconda/install/).
 
 ```
 export PATH=$HOME/anacondaPy37/bin:$PATH
@@ -92,5 +94,5 @@ After this, SQANTI-SIM is ready to use. To use SQANTI-SIM, just run the scripts 
 (SQANTI-SIM.env)$ python sqanti-sim.py
 
 # [SQANTI-SIM] usage: python sqanti-sim.py <mode> --help
-# [SQANTI-SIM] modes: classif, preparatory, sim, eval
+# [SQANTI-SIM] modes: classif, design, sim, full-sim, eval
 ```
