@@ -38,7 +38,7 @@ Following dependencies are required for running *SQANTI-SIM*:
 * [cDNA_Cupcake](https://github.com/Magdoll/cDNA_Cupcake) (Tested with version 29.0.0)
 * [IsoSeqSim](https://github.com/yunhaowang/IsoSeqSim) (Tested with version 0.2)
 * [NanoSim requirements](https://github.com/bcgsc/NanoSim) (Tested with version 3.1.0)
-* [PBSIM3](https://github.com/yukiteruono/pbsim3) (Tested wuth version 3.0.0)
+* [PBSIM3](https://github.com/yukiteruono/pbsim3) (Tested with version 3.0.0)
 * [SQANTI3 requirements](https://github.com/ConesaLab/SQANTI3) (Tested with version 5.1.2)
 
 SQANTI-SIM has been tested on python 3.10.11 and R 4.2.3. You can check your python and R versions by:
