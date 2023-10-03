@@ -15,3 +15,5 @@ Welcome to the SQANTI-SIM wiki!
 - [SQANTI-SIM: design](https://github.com/ConesaLab/SQANTI-SIM/wiki/SQANTI-SIM:-design)
 
 - [SQANTI-SIM: sim](https://github.com/ConesaLab/SQANTI-SIM/wiki/SQANTI-SIM:-sim)
+
+- [Tutorial](https://github.com/ConesaLab/SQANTI-SIM/wiki/Tutorial)
