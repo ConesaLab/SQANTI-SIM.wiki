@@ -10,10 +10,12 @@ Following dependencies are required for running *SQANTI-SIM*:
 #### Python packages
 
 ![python](https://img.shields.io/badge/python-3.7-blue)
+* bcbio-gff (Tested with version 0.7.0)
 * bx-python (Tested with version 0.9.0)
 * BioPython (Tested with version 1.81)
 * numpy (Tested with version 1.24.3)
 * pandas (Tested with version 2.0.1)
+* pybedtools (Tested with version 0.9.0)
 * scipy (Tested with version 1.10.1)
 * tqdm (Tested with version 4.65.0)
 
@@ -21,7 +23,7 @@ Following dependencies are required for running *SQANTI-SIM*:
 
 ![R](https://img.shields.io/badge/R-4.1.2-blue)
 * [polyester](https://github.com/alyssafrazee/polyester) (Tested with version 1.34.0)
-* dplyr (Tested with version 1.1.2)
+* dplyr (Tested with version 2.3.2)
 * ggplot2 (Tested with version 3.4.2)
 * ggpubr (Tested with version 0.6.0)
 * tidyr (Tested with version 1.3.0)
@@ -36,6 +38,7 @@ Following dependencies are required for running *SQANTI-SIM*:
 * [Minimap2](https://github.com/lh3/minimap2) (Tested with version 2.26)
 * [STAR](https://github.com/alexdobin/STAR) (Tested with version 2.7.10b)
 * [cDNA_Cupcake](https://github.com/Magdoll/cDNA_Cupcake) (Tested with version 29.0.0)
+* [GffRead](https://github.com/gpertea/gffread) (Tested with version 0.12.7)
 * [IsoSeqSim](https://github.com/yunhaowang/IsoSeqSim) (Tested with version 0.2)
 * [NanoSim requirements](https://github.com/bcgsc/NanoSim) (Tested with version 3.1.0)
 * [PBSIM3](https://github.com/yukiteruono/pbsim3) (Tested with version 3.0.0)
