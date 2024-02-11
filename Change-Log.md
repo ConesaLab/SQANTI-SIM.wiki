@@ -1,6 +1,12 @@
-Current version (04/10/2023): **0.2.1**
+Current version (11/02/2024): **0.2.2**
 
 Updates, patches and releases:
+
+### Version 0.2.2 (11/02/2024)
+
+#### Fixes:
+
+- Addressed issues with SQANTI-SIM evaluation metrics resulting from redundant TP isoforms.
 
 ### Version 0.2.1 (04/10/2023)
 
