@@ -99,3 +99,13 @@ After this, SQANTI-SIM is ready to use. To use SQANTI-SIM, just run the scripts 
 # [SQANTI-SIM] usage: python sqanti-sim.py <mode> --help
 # [SQANTI-SIM] modes: classif, design, sim, full-sim, eval
 ```
+
+#### 4. Install pbsim3
+
+To install pbsim3, a simulation software for generating PacBio sequencing data, follow these steps:
+
+```bash
+git clone https://github.com/yukiteruono/pbsim3.git
+cd pbsim3
+./configure; make; make install
+```
