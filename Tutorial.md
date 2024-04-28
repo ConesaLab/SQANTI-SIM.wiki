@@ -22,22 +22,20 @@ After activating the Anaconda environment, your prompt should look like this:
 (SQANTI-SIM.env)$
 ```
 
-Keep the environment active while using the SQANTI-SIM scripts. To complete the setup, add `cDNA_Cupcake/sequence` and `SQANTI-SIM` to the `$PYTHONPATH` and `$PATH`:
+Keep the environment active while using the SQANTI-SIM scripts. To complete the setup, add `SQANTI-SIM` to the `$PYTHONPATH` and `$PATH`:
 
 ```
-export PYTHONPATH=$PYTHONPATH:<path_to>/cDNA_Cupcake/sequence/
-export PYTHONPATH=$PYTHONPATH:<path_to>/cDNA_Cupcake/
 export PATH="$PATH:<path_to>/SQANTI-SIM/"
 ```
 
 #### Simulate ONT data
 
-We will use the example datasets located in `<path_to>/SQANTI-SIM/example/input` ([UHR_chr22_mini.gtf](https://github.com/ConesaLab/SQANTI-SIM/blob/main/example/input/UHR_chr22_mini.gtf) and [GRCh38.p13_chr22_mini.fasta](https://github.com/ConesaLab/SQANTI-SIM/blob/main/example/input/GRCh38.p13_chr22_mini.fasta)) to simulate long reads from 1000 transcripts. Of these, 150 are novel transcripts (50 ISM, 50 NIC, and 50 NNC). This simulation will generate ONT (`--ont`) cDNA reads (you can change this using `--read_type dRNA`) from 1000 different isoforms (`--trans_number 1000`), with 50 ISM, 50 NIC, and 50 NNC transcripts. Since we are running the simulation in `sample` mode and not specifying the number of long reads to simulate (not using `--long_count`), expression values will be assigned based on empirical pre-analyzed expression distributions.
+We will use the example datasets located in `<path_to>/SQANTI-SIM/example/mouse` ([mm39_refGene_subset.gtf](https://github.com/ConesaLab/SQANTI-SIM/blob/main/example/mouse/example_detected_isoforms_mm39.gtf) and [mm39_chr1_subsequence.fa](https://github.com/ConesaLab/SQANTI-SIM/blob/main/example/mouse/mm39_chr1_subsequence.fa) to simulate long reads from 1000 transcripts. Of these, 150 are novel transcripts (50 ISM, 50 NIC, and 50 NNC). This simulation will generate ONT (`--ont`) cDNA reads (you can change this using `--read_type dRNA`) from 1000 different isoforms (`--trans_number 1000`), with 50 ISM, 50 NIC, and 50 NNC transcripts. Since we are running the simulation in `sample` mode and not specifying the number of long reads to simulate (not using `--long_count`), expression values will be assigned based on empirical pre-analyzed expression distributions.
 
 ```
 sqanti-sim.py full-sim sample \
-    --gtf <path_to>/SQANTI-SIM/example/input/UHR_chr22_mini.gtf \
-    --genome <path_to>/SQANTI-SIM/example/input/GRCh38.p13_chr22_mini.fasta \
+    --gtf <path_to>/SQANTI-SIM/example/mouse/mm39_refGene_subset.gtf \
+    --genome <path_to>/SQANTI-SIM/example/mouse/mm39_chr1_subsequence.fa \
     --trans_number 1000 \
     --ISM 50 --NIC 50 --NNC 50 \
     --ont \
@@ -50,9 +48,9 @@ In this example, we provide a reconstructed transcriptome using this simulated d
 
 ```
 sqanti-sim.py eval \
-    --transcriptome <path_to>/SQANTI-SIM/example/input/example_detected_isoforms.gtf \
+    --transcriptome <path_to>/SQANTI-SIM/example/mouse/example_detected_isoforms_mm39.gtf \
     --gtf sqanti-sim_modified.gtf \
-    --genome <path_to>/SQANTI-SIM/example/input/GRCh38.p13_chr22_mini.fasta \
+    --genome <path_to>/SQANTI-SIM/example/mouse/mm39_chr1_subsequence.fa \
     -i sqanti-sim_index.tsv \
     -d tutorial_eval
 ```
