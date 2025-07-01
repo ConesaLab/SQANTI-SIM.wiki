@@ -78,19 +78,6 @@ conda env create -f SQANTI-SIM.conda_env.yml
 conda activate SQANTI-SIM.env
 ```
 
-#### 3. Install cDNA_Cupcake
-
-SQANTI-SIM makes use of cDNA_Cupcake, which cannot be automatically installed with Anaconda. If you don't have [cDNA_Cupcake](https://github.com/Magdoll/cDNA_Cupcake) installed, first activate the SQANTI-SIM environment and then execute the following commands:
-
-```
-(SQANTI-SIM.env)$ git clone https://github.com/Magdoll/cDNA_Cupcake.git
-(SQANTI-SIM.env)$ cd cDNA_Cupcake
-(SQANTI-SIM.env)$ python setup.py build
-(SQANTI-SIM.env)$ python setup.py install
-(SQANTI-SIM.env)$ export PYTHONPATH=$PYTHONPATH:<path_to>/cDNA_Cupcake/sequence/
-(SQANTI-SIM.env)$ export PYTHONPATH=$PYTHONPATH:<path_to>/cDNA_Cupcake/
-```
-
 After this, SQANTI-SIM is ready to use. To use SQANTI-SIM, just run the scripts directly; it does not require installation for itself. You can check whether the setup is complete by:
 
 ```
@@ -98,14 +85,4 @@ After this, SQANTI-SIM is ready to use. To use SQANTI-SIM, just run the scripts 
 
 # [SQANTI-SIM] usage: python sqanti-sim.py <mode> --help
 # [SQANTI-SIM] modes: classif, design, sim, full-sim, eval
-```
-
-#### 4. Install pbsim3
-
-To install pbsim3, a simulation software for generating PacBio sequencing data, follow these steps:
-
-```bash
-git clone https://github.com/yukiteruono/pbsim3.git
-cd pbsim3
-./configure; make; make install
 ```
