@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ## SQANTI-SIM (development version)
 
+## SQANTI-SIM 0.3.1 (25/09/2025)
+
+### Changed
+- PBSIM3 now runs inside `tmp_dir` with safer handling of compressed/uncompressed outputs.
+- `sqanti-sim.transcripts.fa` is consistently written under `--dir`.
+
+### Documentation
+- Added guidance for parallel runs, including pre-creating `.fai` indexes and job-specific temp dirs.
+
 ## SQANTI-SIM 0.3.0 (25/07/2025)
 
 ### Added
